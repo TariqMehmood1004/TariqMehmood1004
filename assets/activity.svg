@@ -33,7 +33,7 @@
   <rect x="174.5" y="80" width="15" height="15" rx="3" fill="#161616"><title>2026-01-18: 0</title></rect>
   <rect x="174.5" y="99" width="15" height="15" rx="3" fill="#161616"><title>2026-01-19: 0</title></rect>
   <rect x="174.5" y="118" width="15" height="15" rx="3" fill="#161616"><title>2026-01-20: 0</title></rect>
-  <rect x="174.5" y="137" width="15" height="15" rx="3" fill="#b87b17"><title>2026-01-21: 5</title></rect>
+  <rect x="174.5" y="137" width="15" height="15" rx="3" fill="#7a5512"><title>2026-01-21: 5</title></rect>
   <rect x="174.5" y="156" width="15" height="15" rx="3" fill="#161616"><title>2026-01-22: 0</title></rect>
   <rect x="174.5" y="175" width="15" height="15" rx="3" fill="#161616"><title>2026-01-23: 0</title></rect>
   <rect x="174.5" y="194" width="15" height="15" rx="3" fill="#161616"><title>2026-01-24: 0</title></rect>
@@ -100,7 +100,7 @@
   <rect x="345.5" y="156" width="15" height="15" rx="3" fill="#161616"><title>2026-03-26: 0</title></rect>
   <rect x="345.5" y="175" width="15" height="15" rx="3" fill="#161616"><title>2026-03-27: 0</title></rect>
   <rect x="345.5" y="194" width="15" height="15" rx="3" fill="#161616"><title>2026-03-28: 0</title></rect>
-  <rect x="364.5" y="80" width="15" height="15" rx="3" fill="#b87b17"><title>2026-03-29: 5</title></rect>
+  <rect x="364.5" y="80" width="15" height="15" rx="3" fill="#7a5512"><title>2026-03-29: 5</title></rect>
   <rect x="364.5" y="99" width="15" height="15" rx="3" fill="#161616"><title>2026-03-30: 0</title></rect>
   <rect x="364.5" y="118" width="15" height="15" rx="3" fill="#161616"><title>2026-03-31: 0</title></rect>
   <rect x="364.5" y="137" width="15" height="15" rx="3" fill="#161616"><title>2026-04-01: 0</title></rect>
@@ -233,7 +233,7 @@
   <rect x="706.5" y="156" width="15" height="15" rx="3" fill="#161616"><title>2026-08-06: 0</title></rect>
   <rect x="706.5" y="175" width="15" height="15" rx="3" fill="#161616"><title>2026-08-07: 0</title></rect>
   <rect x="706.5" y="194" width="15" height="15" rx="3" fill="#161616"><title>2026-08-08: 0</title></rect>
-  <rect x="725.5" y="80" width="15" height="15" rx="3" fill="#b87b17"><title>2026-08-09: 5</title></rect>
+  <rect x="725.5" y="80" width="15" height="15" rx="3" fill="#7a5512"><title>2026-08-09: 5</title></rect>
   <rect x="725.5" y="99" width="15" height="15" rx="3" fill="#161616"><title>2026-08-10: 0</title></rect>
   <rect x="725.5" y="118" width="15" height="15" rx="3" fill="#4a3510"><title>2026-08-11: 2</title></rect>
   <rect x="725.5" y="137" width="15" height="15" rx="3" fill="#161616"><title>2026-08-12: 0</title></rect>
@@ -258,7 +258,7 @@
   <rect x="782.5" y="99" width="15" height="15" rx="3" fill="#161616"><title>2026-08-31: 0</title></rect>
   <rect x="782.5" y="118" width="15" height="15" rx="3" fill="#161616"><title>2026-09-01: 0</title></rect>
   <rect x="782.5" y="137" width="15" height="15" rx="3" fill="#161616"><title>2026-09-02: 0</title></rect>
-  <rect x="782.5" y="156" width="15" height="15" rx="3" fill="#f5a524"><title>2026-09-03: 7</title></rect>
+  <rect x="782.5" y="156" width="15" height="15" rx="3" fill="#b87b17"><title>2026-09-03: 7</title></rect>
   <rect x="782.5" y="175" width="15" height="15" rx="3" fill="#161616"><title>2026-09-04: 0</title></rect>
   <rect x="782.5" y="194" width="15" height="15" rx="3" fill="#f5a524"><title>2026-09-05: 12</title></rect>
   <rect x="801.5" y="80" width="15" height="15" rx="3" fill="#161616"><title>2026-09-06: 0</title></rect>
@@ -321,7 +321,7 @@
   <rect x="953.5" y="99" width="15" height="15" rx="3" fill="#161616"><title>2026-11-02: 0</title></rect>
   <rect x="953.5" y="118" width="15" height="15" rx="3" fill="#161616"><title>2026-11-03: 0</title></rect>
   <rect x="953.5" y="137" width="15" height="15" rx="3" fill="#161616"><title>2026-11-04: 0</title></rect>
-  <rect x="953.5" y="156" width="15" height="15" rx="3" fill="#f5a524"><title>2026-11-05: 8</title></rect>
+  <rect x="953.5" y="156" width="15" height="15" rx="3" fill="#b87b17"><title>2026-11-05: 8</title></rect>
   <rect x="953.5" y="175" width="15" height="15" rx="3" fill="#161616"><title>2026-11-06: 0</title></rect>
   <rect x="953.5" y="194" width="15" height="15" rx="3" fill="#161616"><title>2026-11-07: 0</title></rect>
   <rect x="972.5" y="80" width="15" height="15" rx="3" fill="#161616"><title>2026-11-08: 0</title></rect>
@@ -372,48 +372,48 @@
   <rect x="1086.5" y="137" width="15" height="15" rx="3" fill="#161616"><title>2026-12-23: 0</title></rect>
   <rect x="1086.5" y="156" width="15" height="15" rx="3" fill="#161616"><title>2026-12-24: 0</title></rect>
   <rect x="1086.5" y="175" width="15" height="15" rx="3" fill="#161616"><title>2026-12-25: 0</title></rect>
-  <rect x="1086.5" y="194" width="15" height="15" rx="3" fill="#161616"><title>2026-12-26: 0</title></rect>
+  <rect x="1086.5" y="194" width="15" height="15" rx="3" fill="#f5a524"><title>2026-12-26: 11</title></rect>
   <line x1="40" y1="240" x2="1160" y2="240" stroke="#1f1f1f" />
-  <text x="120" y="294" text-anchor="middle" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="32" font-weight="800" letter-spacing="-1" fill="#fafafa">140</text>
+  <text x="120" y="294" text-anchor="middle" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="32" font-weight="800" letter-spacing="-1" fill="#fafafa">151</text>
   <text x="120" y="318" text-anchor="middle" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.5" fill="#8a8a8a">CONTRIBUTIONS</text>
-  <text x="280" y="294" text-anchor="middle" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="32" font-weight="800" letter-spacing="-1" fill="#fafafa">120</text>
+  <text x="280" y="294" text-anchor="middle" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="32" font-weight="800" letter-spacing="-1" fill="#fafafa">130</text>
   <text x="280" y="318" text-anchor="middle" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.5" fill="#8a8a8a">COMMITS</text>
   <text x="440" y="294" text-anchor="middle" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="32" font-weight="800" letter-spacing="-1" fill="#fafafa">2</text>
   <text x="440" y="318" text-anchor="middle" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.5" fill="#8a8a8a">PULL REQUESTS</text>
-  <text x="600" y="294" text-anchor="middle" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="32" font-weight="800" letter-spacing="-1" fill="#fafafa">0</text>
+  <text x="600" y="294" text-anchor="middle" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="32" font-weight="800" letter-spacing="-1" fill="#fafafa">1</text>
   <text x="600" y="318" text-anchor="middle" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.5" fill="#8a8a8a">CURRENT STREAK</text>
   <text x="760" y="294" text-anchor="middle" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="32" font-weight="800" letter-spacing="-1" fill="#fafafa">3</text>
   <text x="760" y="318" text-anchor="middle" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.5" fill="#8a8a8a">LONGEST STREAK</text>
-  <text x="920" y="294" text-anchor="middle" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="32" font-weight="800" letter-spacing="-1" fill="#fafafa">95</text>
+  <text x="920" y="294" text-anchor="middle" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="32" font-weight="800" letter-spacing="-1" fill="#fafafa">96</text>
   <text x="920" y="318" text-anchor="middle" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.5" fill="#8a8a8a">REPOSITORIES</text>
   <text x="1080" y="294" text-anchor="middle" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="32" font-weight="800" letter-spacing="-1" fill="#fafafa">84</text>
   <text x="1080" y="318" text-anchor="middle" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.5" fill="#8a8a8a">STARS EARNED</text>
   <line x1="40" y1="340" x2="1160" y2="340" stroke="#1f1f1f" />
   <clipPath id="bar"><rect x="40" y="360" width="1120" height="10" rx="5" /></clipPath>
   <g clip-path="url(#bar)">
-    <rect x="40" y="360" width="508.4410957252629" height="10" fill="#3572A5" />
-    <rect x="548.4410957252629" y="360" width="416.03599668063885" height="10" fill="#DA5B0B" />
-    <rect x="964.4770924059018" y="360" width="76.51056119266536" height="10" fill="#00B4AB" />
-    <rect x="1040.9876535985672" y="360" width="32.59185305626578" height="10" fill="#e34c26" />
-    <rect x="1073.579506654833" y="360" width="21.445962648672527" height="10" fill="#f1e05a" />
-    <rect x="1095.0254693035056" y="360" width="20.911512948910566" height="10" fill="#3178c6" />
-    <rect x="1115.936982252416" y="360" width="13.960221906410535" height="10" fill="#663399" />
-    <rect x="1129.8972041588265" y="360" width="30.102795841173457" height="10" fill="#3a3a3a" />
+    <rect x="40" y="360" width="467.5785161513338" height="10" fill="#3572A5" />
+    <rect x="507.5785161513338" y="360" width="382.5157745860905" height="10" fill="#DA5B0B" />
+    <rect x="890.0942907374243" y="360" width="70.34606815788268" height="10" fill="#00B4AB" />
+    <rect x="960.440358895307" y="360" width="60.50309201097231" height="10" fill="#dea584" />
+    <rect x="1020.9434509062793" y="360" width="45.28093105106439" height="10" fill="#3178c6" />
+    <rect x="1066.2243819573437" y="360" width="30.101413904094393" height="10" fill="#e34c26" />
+    <rect x="1096.325795861438" y="360" width="22.3378257842562" height="10" fill="#f1e05a" />
+    <rect x="1118.6636216456943" y="360" width="41.33637835430571" height="10" fill="#3a3a3a" />
   </g>
   <circle cx="45" cy="402" r="5" fill="#3572A5" />
-  <text x="56" y="407" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#d4d4d4">Python 45.4%</text>
+  <text x="56" y="407" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#d4d4d4">Python 41.7%</text>
   <circle cx="177.8" cy="402" r="5" fill="#DA5B0B" />
-  <text x="188.8" y="407" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#d4d4d4">Jupyter Notebook 37.1%</text>
+  <text x="188.8" y="407" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#d4d4d4">Jupyter Notebook 34.2%</text>
   <circle cx="384.6" cy="402" r="5" fill="#00B4AB" />
-  <text x="395.6" y="407" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#d4d4d4">Dart 6.8%</text>
-  <circle cx="495.20000000000005" cy="402" r="5" fill="#e34c26" />
-  <text x="506.20000000000005" y="407" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#d4d4d4">HTML 2.9%</text>
-  <circle cx="605.8000000000001" cy="402" r="5" fill="#f1e05a" />
-  <text x="616.8000000000001" y="407" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#d4d4d4">JavaScript 1.9%</text>
-  <circle cx="760.8000000000001" cy="402" r="5" fill="#3178c6" />
-  <text x="771.8000000000001" y="407" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#d4d4d4">TypeScript 1.9%</text>
-  <circle cx="915.8000000000001" cy="402" r="5" fill="#663399" />
-  <text x="926.8000000000001" y="407" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#d4d4d4">CSS 1.2%</text>
-  <circle cx="1019.0000000000001" cy="402" r="5" fill="#3a3a3a" />
-  <text x="1030" y="407" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#d4d4d4">Other 2.7%</text>
+  <text x="395.6" y="407" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#d4d4d4">Dart 6.3%</text>
+  <circle cx="495.20000000000005" cy="402" r="5" fill="#dea584" />
+  <text x="506.20000000000005" y="407" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#d4d4d4">Rust 5.4%</text>
+  <circle cx="605.8000000000001" cy="402" r="5" fill="#3178c6" />
+  <text x="616.8000000000001" y="407" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#d4d4d4">TypeScript 4.0%</text>
+  <circle cx="760.8000000000001" cy="402" r="5" fill="#e34c26" />
+  <text x="771.8000000000001" y="407" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#d4d4d4">HTML 2.7%</text>
+  <circle cx="871.4000000000001" cy="402" r="5" fill="#f1e05a" />
+  <text x="882.4000000000001" y="407" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#d4d4d4">JavaScript 2.0%</text>
+  <circle cx="1026.4" cy="402" r="5" fill="#3a3a3a" />
+  <text x="1037.4" y="407" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#d4d4d4">Other 3.7%</text>
 </svg>
